@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Background -->
+  <rect width="300" height="300" rx="12" fill="#E8F0FB"/>
+  <!-- Shirt / Body -->
+  <ellipse cx="150" cy="265" rx="90" ry="60" fill="#1B2A4A"/>
+  <!-- Collar detail -->
+  <polygon points="150,210 135,240 150,230 165,240" fill="#FBF8F1"/>
+  <!-- Neck -->
+  <rect x="135" y="195" width="30" height="25" rx="6" fill="#D4A87A"/>
+  <!-- Head -->
+  <ellipse cx="150" cy="170" rx="58" ry="65" fill="#D4A87A"/>
+  <!-- Hair -->
+  <ellipse cx="150" cy="115" rx="58" ry="30" fill="#2C1A0E"/>
+  <rect x="92" y="115" width="16" height="45" rx="8" fill="#2C1A0E"/>
+  <rect x="192" y="115" width="16" height="45" rx="8" fill="#2C1A0E"/>
+  <!-- Eyes -->
+  <ellipse cx="130" cy="168" rx="8" ry="9" fill="white"/>
+  <ellipse cx="170" cy="168" rx="8" ry="9" fill="white"/>
+  <circle cx="132" cy="169" r="5" fill="#2C1A0E"/>
+  <circle cx="172" cy="169" r="5" fill="#2C1A0E"/>
+  <circle cx="134" cy="167" r="2" fill="white"/>
+  <circle cx="174" cy="167" r="2" fill="white"/>
+  <!-- Eyebrows -->
+  <path d="M120 155 Q130 150 140 155" stroke="#2C1A0E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M160 155 Q170 150 180 155" stroke="#2C1A0E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M148 175 Q145 190 150 195 Q155 190 152 175" stroke="#B8845A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Smile -->
+  <path d="M132 208 Q150 222 168 208" stroke="#B8845A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Ears -->
+  <ellipse cx="92" cy="172" rx="10" ry="14" fill="#D4A87A"/>
+  <ellipse cx="208" cy="172" rx="10" ry="14" fill="#D4A87A"/>
+  <!-- Mortarboard hat -->
+  <rect x="100" y="100" width="100" height="14" rx="3" fill="#1B2A4A"/>
+  <polygon points="150,68 210,102 150,96 90,102" fill="#1B2A4A"/>
+  <circle cx="150" cy="68" r="6" fill="#E8A317"/>
+  <line x1="210" y1="102" x2="218" y2="128" stroke="#E8A317" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="214,126 218,134 222,126" fill="#E8A317"/>
+</svg>

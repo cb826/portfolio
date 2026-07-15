@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#1B2A4A"/>
+  <!-- Background decoration -->
+  <circle cx="320" cy="180" r="160" fill="#243552" opacity="0.5"/>
+  <circle cx="320" cy="180" r="100" fill="#2C3F60" opacity="0.5"/>
+  <!-- Play button -->
+  <circle cx="320" cy="180" r="52" fill="none" stroke="#E8A317" stroke-width="3" opacity="0.9"/>
+  <polygon points="308,158 308,202 350,180" fill="#E8A317" opacity="0.95"/>
+  <!-- Label -->
+  <text x="320" y="256" font-family="serif" font-size="18" fill="#FBF8F1" text-anchor="middle" opacity="0.9">Introduction to Web Technologies</text>
+  <text x="320" y="278" font-family="monospace" font-size="12" fill="#E8A317" text-anchor="middle" opacity="0.8">COS 106 — Demo Video</text>
+  <!-- Decorative lines -->
+  <line x1="80" y1="300" x2="230" y2="300" stroke="#E8A317" stroke-width="1" opacity="0.3"/>
+  <line x1="410" y1="300" x2="560" y2="300" stroke="#E8A317" stroke-width="1" opacity="0.3"/>
+</svg>

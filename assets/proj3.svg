@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" rx="10" fill="#FBF8F1"/>
+  <!-- Card shadow -->
+  <rect x="22" y="22" width="356" height="206" rx="12" fill="#e0d8cc"/>
+  <!-- Main card -->
+  <rect x="18" y="18" width="356" height="206" rx="12" fill="white" stroke="#E8A317" stroke-width="2"/>
+  <!-- Header bar -->
+  <rect x="18" y="18" width="356" height="48" rx="12" fill="#1B2A4A"/>
+  <rect x="18" y="48" width="356" height="18" fill="#1B2A4A"/>
+  <text x="197" y="48" font-family="serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">📅 Study Planner</text>
+  <!-- Stats row -->
+  <rect x="32" y="78" width="90" height="40" rx="8" fill="#FBF8F1" stroke="#E8A317" stroke-width="1.5"/>
+  <rect x="136" y="78" width="90" height="40" rx="8" fill="#FBF8F1" stroke="#1DA54A" stroke-width="1.5"/>
+  <rect x="240" y="78" width="112" height="40" rx="8" fill="#FBF8F1" stroke="#C0392B" stroke-width="1.5"/>
+  <text x="77" y="94" font-family="monospace" font-size="14" font-weight="bold" fill="#E8A317" text-anchor="middle">8</text>
+  <text x="77" y="109" font-family="monospace" font-size="8" fill="#3D4654" text-anchor="middle">TOTAL</text>
+  <text x="181" y="94" font-family="monospace" font-size="14" font-weight="bold" fill="#1DA54A" text-anchor="middle">5</text>
+  <text x="181" y="109" font-family="monospace" font-size="8" fill="#3D4654" text-anchor="middle">DONE</text>
+  <text x="296" y="94" font-family="monospace" font-size="14" font-weight="bold" fill="#C0392B" text-anchor="middle">3</text>
+  <text x="296" y="109" font-family="monospace" font-size="8" fill="#3D4654" text-anchor="middle">PENDING</text>
+  <!-- Task items -->
+  <rect x="28" y="128" width="340" height="22" rx="5" fill="#f0ede6"/>
+  <circle cx="46" cy="139" r="7" fill="#1DA54A"/>
+  <text x="46" y="143" font-family="monospace" font-size="10" fill="white" text-anchor="middle">✓</text>
+  <text x="62" y="143" font-family="monospace" font-size="10" fill="#888" text-decoration="line-through">Submit COS106 Assignment 3</text>
+  <rect x="280" y="131" width="40" height="16" rx="4" fill="#d4edda"/>
+  <text x="300" y="143" font-family="monospace" font-size="8" fill="#1DA54A" text-anchor="middle">LOW</text>
+  <rect x="28" y="156" width="340" height="22" rx="5" fill="#f0ede6"/>
+  <circle cx="46" cy="167" r="7" fill="none" stroke="#3D4654" stroke-width="1.5"/>
+  <text x="62" y="171" font-family="monospace" font-size="10" fill="#3D4654">Read Chapter 7 — Networking</text>
+  <rect x="280" y="159" width="40" height="16" rx="4" fill="#fff3cd"/>
+  <text x="300" y="171" font-family="monospace" font-size="8" fill="#E8A317" text-anchor="middle">MED</text>
+  <rect x="28" y="184" width="340" height="22" rx="5" fill="#f0ede6"/>
+  <circle cx="46" cy="195" r="7" fill="none" stroke="#3D4654" stroke-width="1.5"/>
+  <text x="62" y="199" font-family="monospace" font-size="10" fill="#3D4654">Prepare for MTH201 test</text>
+  <rect x="280" y="187" width="40" height="16" rx="4" fill="#f8d7da"/>
+  <text x="300" y="199" font-family="monospace" font-size="8" fill="#C0392B" text-anchor="middle">HIGH</text>
+  <!-- Label -->
+  <text x="200" y="242" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1B2A4A" text-anchor="middle">Academic Planner UI Design</text>
+</svg>
